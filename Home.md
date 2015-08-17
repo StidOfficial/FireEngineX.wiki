@@ -1,9 +1,10 @@
-Welcome to the FireEngineX wiki!
+### Welcome to the FireEngineX wiki!
 
 FireEngineX is created by StidOfficial and writen in JavaSE-1.8.
+
 Edited by Eclipse Luna 4.4.2
 
-Java 8 System Requirements
+# Java 8 System Requirements
 
 Detailed information on system requirements for Java 8 are available at Java 8 Supported System Configurations.
 Windows
